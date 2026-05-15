@@ -1,0 +1,9 @@
+ID,Description,Owner,Priority,Status,Due Date,Dependencies,Date Raised,Date Completed,Notes
+A-001,"[Example] Finalise ITSM service catalogue with MLA business owners",Business Analyst,High,Open,2026-05-29,,2026-05-15,,
+A-002,"[Example] Complete SLA negotiation and document agreed targets",Project Manager,High,Open,2026-05-22,,2026-05-15,,
+A-003,"[Example] Configure ServiceNow Incident Management module per agreed process design",Technical Lead,High,Open,2026-06-05,A-001; A-002,2026-05-15,,
+A-004,"[Example] Develop end-user training materials for service desk agents",Training Lead,Medium,Open,2026-06-12,A-001,2026-05-15,,
+A-005,"[Example] Stand up ITSM test environment with representative data set",Technical Lead,High,Open,2026-05-22,,2026-05-15,,
+A-006,"[Example] Conduct Change Advisory Board (CAB) inception workshop",Project Manager,Medium,Open,2026-05-29,,2026-05-15,,
+A-007,"[Example] Obtain steering committee sign-off on phased go-live plan",Project Manager,High,Open,2026-05-20,,2026-05-15,,
+A-008,"[Example] Define and agree escalation matrix for P1/P2 incidents",ITSM Lead,Medium,Open,2026-06-05,,2026-05-15,,

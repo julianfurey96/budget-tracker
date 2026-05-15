@@ -1,0 +1,6 @@
+ID,Date,Description,Rationale,Decision Made By,Alternatives Considered,Impact (Scope/Schedule/Cost/Quality),Status,Notes
+D-001,2026-05-15,"[Example] Adopt ServiceNow as the ITSM platform for MLA delivery","Existing enterprise licence; aligns with organisational standard","Project Steering Committee","Freshservice; Jira Service Management","Scope: defines integration requirements","Approved",
+D-002,2026-05-15,"[Example] Phased go-live: Incident and Change Management first","Reduces risk; allows business to adapt incrementally","Project Sponsor","Single big-bang go-live","Schedule: extends overall programme by 6 weeks","Approved",
+D-003,2026-05-15,"[Example] MLA service desk to be outsourced to Tier-1 provider","Cost reduction; 24/7 coverage requirement","Project Sponsor & MLA Director","In-house service desk; hybrid model","Cost: reduces ongoing opex by ~20%","Approved",
+D-004,2026-05-15,"[Example] ITIL 4 framework adopted as process baseline","Industry standard; aligns with MLA contractual requirements","ITSM Lead","COBIT; bespoke framework","Quality: ensures compliance and auditability","Approved",
+D-005,2026-05-15,"[Example] SLA targets to be negotiated before tool configuration begins","Prevents rework of workflow automation","Project Manager","Configure tool first then overlay SLAs","Quality: reduces configuration rework risk","Pending",

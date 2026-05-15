@@ -1,0 +1,6 @@
+ID,Category,Description,Priority,Impact,Owner,Status,Resolution,Date Raised,Target Resolution Date,Date Closed,Notes
+I-001,Technical,"[Example] ITSM tool configuration does not match agreed service catalogue structure",High,"Service catalogue unavailable to end users; blocks UAT",ITSM Lead,Open,,2026-05-15,,,
+I-002,Process,"[Example] Incident classification taxonomy not finalised by business",High,"Prevents incident workflow build; risks rework",Business Analyst,Open,,2026-05-15,,,
+I-003,People,"[Example] Training materials not yet approved by MLA service owner",Medium,"Delays end-user training schedule",Training Lead,Open,,2026-05-15,,,
+I-004,Governance,"[Example] RACI for ITSM Change Advisory Board not agreed",Medium,"CAB cannot be stood up; change management process blocked",Project Manager,Open,,2026-05-15,,,
+I-005,Technical,"[Example] Test environment does not reflect production data volumes",Low,"Performance testing results unreliable",Technical Lead,Open,,2026-05-15,,,
